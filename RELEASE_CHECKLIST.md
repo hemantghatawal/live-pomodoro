@@ -17,3 +17,12 @@
 - Sound needs a fresh user gesture after reload. Physical speaker output and mobile Safari should be checked on real devices.
 - Narrow portrait view intentionally crops the room; landscape shows more of the room and floor activities.
 - Slow-network behavior was reviewed in code; a throttled-network performance measurement and a real-device soak test remain to be performed.
+
+## Local presence feature — 2026-09-15
+
+- 122 unit/hook tests pass, including presence retries, payload validation and gradual virtual variation.
+- Actual local Worker/SQLite integration passes: duplicate and concurrent check-ins count once, distinct IDs increment, invalid bodies and cross-origin requests are rejected, GET does not create visitors, and idle sessions expire after 90 seconds.
+- Two browser tabs of the same local app visibly showed one real visitor.
+- Counter renders below the timer with separate real/virtual detail text.
+- Type checks for frontend and Worker, plus production build, pass.
+- This new backend has not been deployed. The earlier static staging publication does not include it.

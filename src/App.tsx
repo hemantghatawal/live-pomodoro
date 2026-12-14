@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { AmbientBackdrop } from './components/scene/AmbientBackdrop';
 import { Room } from './components/scene/Room';
 import { Controls } from './components/hud/Controls';
+import { Presence } from './components/hud/Presence';
 import { Countdown } from './components/hud/Countdown';
 import { Wordmark } from './components/hud/Wordmark';
 import { AssetStatus, type ScenePreview } from './components/dev/AssetStatus';
@@ -108,6 +109,7 @@ export function App() {
         {/* Anchored bottom-left, so the room has the rest of the frame. */}
         <main>
           <Countdown countdown={cycle.countdown} phase={cycle.phase} nextLabel={nextLabel} />
+          <Presence />
         </main>
       </div>
 
